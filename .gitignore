@@ -1,10 +1,21 @@
 
+# Python environment
 venv/
-.env
-__pycache__/
-*.pyc
-.streamlit/secrets.toml
-.DS_Store
+.venv/
 
-# Ignore uploaded PDF documents
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Uploaded documents
 documents/*.pdf
+
+# System files
+.DS_Store
+Thumbs.db
